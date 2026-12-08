@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="flex items-center gap-4 rounded-2xl bg-black/10 p-4 text-white sm:p-5">
             <img className="size-11 shrink-0 object-contain sm:size-[54px]" src="/feike-silke-logo.png" alt="" />
             <div>
-              <h2 className="font-serif text-lg font-bold leading-tight sm:text-[21px]">Hondenoppas Dokkum</h2>
+              <h2 className="font-serif text-lg font-bold leading-tight sm:text-[21px]">Hondenoppas Feike & Silke</h2>
               <p className="mt-1 max-w-[260px] text-xs leading-relaxed text-white/85 sm:text-sm">{t('footer.description')}</p>
             </div>
           </div>
