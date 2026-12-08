@@ -28,10 +28,9 @@
     "contact": "Contact"
   },
   "home": {
-    "badge": "Vertrouwde dierenopvang in Dokkum",
     "titleStart": "Een warme bank, knuffels en ",
     "titleAccent": "alle aandacht",
-    "intro": "Geen kille kennels, maar een echt thuis in Dokkum. We verzorgen jouw hond of kat met persoonlijke liefde en aandacht — alsof het ons eigen dier is.",
+    "intro": "Een fijn plekje waar jouw huisdier zich thuis mag voelen. Met gezellige momenten, aandacht, knuffels en natuurlijk alle tijd om lekker te ontspannen.❤️",
     "request": "Neem contact op",
     "askWhatsapp": "Stel een vraag via WhatsApp",
     "location": "Actief in Dokkum · Persoonlijk contact",
@@ -85,9 +84,9 @@
       {
         "category": "UITLAATSERVICE",
         "title": "Hondenuitlaatservice 🐾",
-        "description": "Stevige en veilige wandelingen in en rondom Dokkum. Na afloop sturen we een foto of filmpje, zodat je ziet hoe het ging.",
+        "description": "Lekker naar buiten, nieuwe geurtjes ontdekken en volop genieten! Na afloop ontvang je een leuke foto of filmpje van de wandeling. ❤️",
         "detail": "Inclusief update",
-        "meta": "Dokkum & regio",
+        "meta": "Samen op pad",
         "alt": "Twee honden wandelen samen aan de lijn"
       }
     ],
@@ -98,7 +97,7 @@
   "faq": {
     "kicker": "GOED OM TE WETEN",
     "title": "Veelgestelde vragen over onze opvang",
-    "intro": "Handige antwoorden over het brengen, halen, de updates en het verblijf in Dokkum.",
+    "intro": "Handige antwoorden over het brengen, halen, de updates en het verblijf.",
     "contactTitle": "Staat jouw vraag er niet tussen?",
     "contactText": "Stuur ons gerust een berichtje. We denken graag met je mee over de zorg voor jouw dier. ❤️",
     "questions": [
@@ -116,7 +115,7 @@
       },
       {
         "question": "Kunnen jullie ook op katten passen?",
-        "answer": "Ja, wij verzorgen ook kattenoppas aan huis in Dokkum en omgeving. Op aanvraag komen we bij je thuis langs om je kat(ten) te voorzien van vers voer en water, de kattenbak schoon te maken en natuurlijk voor wat extra knuffels en speelplezier! 🐱❤️"
+        "answer": "Ja, wij verzorgen ook kattenoppas aan huis. Op aanvraag komen we bij je thuis langs om je kat(ten) te voorzien van vers voer en water, de kattenbak schoon te maken en natuurlijk voor wat extra knuffels en speelplezier! 🐱❤️"
       },
       {
         "question": "Is een kennismaking vooraf mogelijk?",
@@ -125,17 +124,15 @@
     ]
   },
   "footer": {
-    "description": "Liefdevolle honden- & kattenopvang in Dokkum",
+    "description": "Liefdevolle honden- & kattenopvang",
     "contact": "Contact & locatie",
     "address": "Dokkum",
     "phone": "Bellen of WhatsApp",
     "hoursTitle": "Openingstijden",
     "hoursDays": "Maandag t/m zondag",
     "hoursTime": "07:00–22:00",
-    "serviceAreaTitle": "Werkgebied",
-    "serviceArea": "Dokkum en omgeving",
     "whatsapp": "WhatsApp ons",
-    "copyright": "© 2026 Hondenoppas Dokkum",
+    "copyright": "© 2026 Honden bij ons",
     "madeBy": "Website gemaakt door"
   },
   "photos": {
@@ -340,7 +337,7 @@
   },
   "care": {
     "title": "De zorg die past bij jouw dier.",
-    "intro": "Een dagje opvang, een logeeradres tijdens je vakantie of hulp bij het uitlaten? Ontdek wat we voor jou en jouw viervoeter kunnen betekenen in Dokkum en omgeving.",
+    "intro": "Een dagje opvang, een logeeradres tijdens je vakantie of hulp bij het uitlaten? Ontdek wat we voor jou en jouw viervoeter kunnen betekenen.",
     "chooseLabel": "Kies een dienst",
     "services": [
       {
@@ -378,7 +375,7 @@
         "id": "uitlaten",
         "category": "SAMEN NAAR BUITEN",
         "title": "Hondenuitlaatservice 🐾",
-        "description": "Even geen tijd om zelf te wandelen? Wij nemen je hond graag mee voor een heerlijke wandeling in de buitenlucht. Van mooie wandelroutes in en rondom Dokkum tot boswandelingen en een bezoekje aan het hondenspeelstrand. We kijken naar wat bij jouw hond past!",
+        "description": "Even geen tijd om zelf te wandelen? Wij nemen je hond graag mee voor een heerlijke wandeling in de buitenlucht. Van mooie wandelroutes in de omgeving tot boswandelingen en een bezoekje aan het hondenspeelstrand. We kijken naar wat bij jouw hond past!",
         "features": [
           "Wandelingen in Dokkum en omgeving",
           "Ook boswandelingen en bezoekjes aan hondenspeelstranden",
@@ -388,13 +385,13 @@
         "alt": "Twee honden wandelen samen aan de lijn op een zonnige weg",
         "action": "Bespreek een wandeling",
         "message": "Hallo! Ik heb interesse in de hondenuitlaatservice. Kunnen we bespreken wat mogelijk is voor mijn hond?",
-        "closing": "Lekker naar buiten, snuffelen en genieten! ❤️"
+        "closing": "Lekker naar buiten, nieuwe geurtjes ontdekken en volop genieten! Na afloop ontvang je een leuke foto of filmpje van de wandeling. ❤️"
       },
       {
         "id": "kattenoppas",
         "category": "IN HET EIGEN VERTROUWDE HUIS",
         "title": "Kattenoppas aan huis 🐱",
-        "description": "Gaat u een dagje weg of op vakantie? Wij verzorgen kattenoppas aan huis in Dokkum en omliggende plaatsen. Op aanvraag komen we bij je thuis langs, zodat jouw kat lekker in de vertrouwde eigen omgeving kan blijven.",
+        "description": "Gaat u een dagje weg of op vakantie? Wij verzorgen kattenoppas aan huis. Op aanvraag komen we bij je thuis langs, zodat jouw kat lekker in de vertrouwde eigen omgeving kan blijven.",
         "features": [
           "Vers voer en schoon drinkwater",
           "Verzorging van de kattenbak",
@@ -403,8 +400,8 @@
         ],
         "alt": "Twee katten liggen samen op een zachte rode deken",
         "action": "Bespreek kattenoppas",
-        "message": "Hallo! Ik zoek kattenoppas aan huis in Dokkum. Kunnen we de verzorging en de gewenste periode bespreken?",
-        "closing": "Ook buiten Dokkum mogelijk, op aanvraag! ❤️"
+        "message": "Hallo! Ik zoek kattenoppas aan huis. Kunnen we de verzorging en de gewenste periode bespreken?",
+        "closing": "Ook in omliggende plaatsen mogelijk, op aanvraag! ❤️"
       }
     ],
     "helpTitle": "Wat past bij jouw dier?",
@@ -423,7 +420,7 @@
     "whatsappText": "Stuur ons een berichtje om de mogelijkheden voor opvang of een wandeling te bespreken.",
     "whatsappAction": "Open WhatsApp",
     "detailsTitle": "Contact & locatie",
-    "area": "Voor dierenopvang en wandelingen in Dokkum en omgeving.",
+    "area": "Voor huiselijke dierenopvang, kattenoppas en fijne wandelingen.",
     "appointment": "Brengen en ophalen is mogelijk binnen deze tijden. Liever eerder brengen of later ophalen? In overleg is er vaak meer mogelijk. We stemmen de tijden altijd persoonlijk met je af! ❤️",
     "questionsText": "Alvast meer weten? Bekijk de",
     "hoursTitle": "Openingstijden & afspraken",

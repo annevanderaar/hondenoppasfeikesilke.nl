@@ -22,14 +22,12 @@ export default function HomePage() {
     <main id="home">
       <section className="mx-auto grid max-w-[1440px] items-center gap-9 px-[21px] py-11 sm:px-8 sm:py-16 lg:grid-cols-[1.2fr_1fr] lg:gap-[4vw] lg:py-[76px] xl:px-12 xl:pb-24">
         <div className="min-w-0 max-w-[680px]">
-          <div className="inline-flex max-w-full items-center gap-2 rounded-full bg-sage px-3.5 py-2 text-[11px] font-semibold tracking-wide text-forest sm:text-[13px]"><span className="size-2 shrink-0 rounded-full bg-forest" />{t('home.badge')}</div>
           <h1 className="mb-4 mt-[22px] font-serif text-[clamp(46px,13vw,66px)] font-semibold leading-[1.04] tracking-[-1.6px] text-ink sm:mb-5 sm:mt-[27px] sm:text-[clamp(48px,6.3vw,82px)] sm:tracking-[-1.8px]">{t('home.titleStart')}<em className="text-clay">{t('home.titleAccent')}</em>.</h1>
           <p className="max-w-[510px] text-[15px] leading-[1.7] text-muted sm:text-lg sm:leading-[1.75]">{t('home.intro')}</p>
           <div className="mt-6 grid gap-2.5 sm:mt-[30px] sm:flex sm:flex-wrap sm:gap-3">
             <a className={`${buttonBase} bg-clay text-white`} href="/contact">{t('home.request')} <span className="text-xl" aria-hidden="true">↗</span></a>
             <a className={`${buttonBase} border border-line bg-white text-ink`} href={whatsapp}><span className="text-xl text-emerald-700" aria-hidden="true">◉</span>{t('home.askWhatsapp')}</a>
           </div>
-          <div className="mt-[18px] flex items-center gap-2 text-[10px] font-medium leading-relaxed text-muted sm:mt-6 sm:text-xs"><span className="size-2 shrink-0 rounded-full bg-emerald-600" />{t('home.location')}</div>
         </div>
         <div className="relative mx-auto w-[calc(100%-14px)] max-w-[530px] rotate-[1.5deg] rounded-[48%_48%_24px_24px] border border-[#f0e8e1] bg-white p-2 shadow-[0_24px_70px_#3d291b19] lg:justify-self-end lg:rounded-[48%_48%_30px_30px] lg:p-3">
           <img className="block h-[min(112vw,440px)] w-full rounded-[48%_48%_18px_18px] object-cover object-[center_65%] sm:h-[460px] lg:h-[540px] lg:rounded-[48%_48%_23px_23px] xl:h-[610px]" src={heroPhoto} alt={t('home.heroAlt')} fetchPriority="high" />

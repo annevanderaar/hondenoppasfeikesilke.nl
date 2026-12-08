@@ -28,10 +28,9 @@
     "contact": "Contact"
   },
   "home": {
-    "badge": "Trusted pet care in Dokkum",
     "titleStart": "A cosy sofa, cuddles and ",
     "titleAccent": "all the attention",
-    "intro": "No cold kennels, but a real home in Dokkum. We care for your dog or cat with personal love and attention — just as if they were our own.",
+    "intro": "A welcoming place where your pet can feel at home. With happy moments, attention, cuddles and plenty of time to relax.❤️",
     "request": "Get in touch",
     "askWhatsapp": "Ask us on WhatsApp",
     "location": "Based in Dokkum · Personal service",
@@ -85,9 +84,9 @@
       {
         "category": "DOG WALKING",
         "title": "Dog walking service 🐾",
-        "description": "Safe, enjoyable walks in and around Dokkum. Afterwards, we will send a photo or video so you can see how it went.",
+        "description": "Time to head outside, discover new scents and enjoy! Afterwards, you’ll receive a lovely photo or video of the walk. ❤️",
         "detail": "Update included",
-        "meta": "Dokkum & nearby",
+        "meta": "Out together",
         "alt": "Two dogs walking together on leads"
       }
     ],
@@ -98,7 +97,7 @@
   "faq": {
     "kicker": "GOOD TO KNOW",
     "title": "Frequently asked questions about our pet care",
-    "intro": "Helpful answers about drop-off, pick-up, updates and your pet’s stay in Dokkum.",
+    "intro": "Helpful answers about drop-off, pick-up, updates and your pet’s stay.",
     "contactTitle": "Have another question?",
     "contactText": "Feel free to send us a message. We would be happy to discuss the care your pet needs. ❤️",
     "questions": [
@@ -116,7 +115,7 @@
       },
       {
         "question": "Do you look after cats too?",
-        "answer": "Yes, we also provide cat sitting at home in Dokkum and the surrounding area. By arrangement, we visit your home to give your cat(s) fresh food and water, clean the litter tray and, of course, spend time cuddling and playing! 🐱❤️"
+        "answer": "Yes, we also provide cat sitting at home. By arrangement, we visit your home to give your cat(s) fresh food and water, clean the litter tray and, of course, spend time cuddling and playing! 🐱❤️"
       },
       {
         "question": "Can we arrange a meeting beforehand?",
@@ -125,17 +124,15 @@
     ]
   },
   "footer": {
-    "description": "Loving dog and cat care in Dokkum",
+    "description": "Loving dog and cat care",
     "contact": "Contact & location",
     "address": "Dokkum",
     "phone": "Call or WhatsApp",
     "hoursTitle": "Opening hours",
     "hoursDays": "Monday to Sunday",
     "hoursTime": "07:00–22:00",
-    "serviceAreaTitle": "Service area",
-    "serviceArea": "Dokkum and nearby areas",
     "whatsapp": "WhatsApp us",
-    "copyright": "© 2026 Hondenoppas Dokkum",
+    "copyright": "© 2026 Dogs with us",
     "madeBy": "Website made by"
   },
   "photos": {
@@ -340,7 +337,7 @@
   },
   "care": {
     "title": "Care that suits your pet.",
-    "intro": "Day care, a place to stay during your holiday or a helping hand with walks? Discover how we can help you and your pet in Dokkum and the surrounding area.",
+    "intro": "Day care, a place to stay during your holiday or a helping hand with walks? Discover how we can help you and your pet.",
     "chooseLabel": "Choose a service",
     "services": [
       {
@@ -378,7 +375,7 @@
         "id": "uitlaten",
         "category": "HEADING OUT TOGETHER",
         "title": "Dog walking service 🐾",
-        "description": "No time to walk your dog yourself? We would love to take them for a wonderful walk in the fresh air. From scenic routes in and around Dokkum to woodland walks and visits to a dog-friendly beach. We choose what suits your dog!",
+        "description": "No time to walk your dog yourself? We would love to take them for a wonderful walk in the fresh air. From scenic local routes to woodland walks and visits to a dog-friendly beach. We choose what suits your dog!",
         "features": [
           "Walks in Dokkum and the surrounding area",
           "Woodland walks and visits to dog-friendly beaches too",
@@ -388,13 +385,13 @@
         "alt": "Two dogs walking together on leads along a sunny road",
         "action": "Discuss a dog walk",
         "message": "Hello! I am interested in your dog walking service. Could we discuss the options for my dog?",
-        "closing": "Time to head outside, sniff around and enjoy! ❤️"
+        "closing": "Time to head outside, discover new scents and enjoy! Afterwards, you’ll receive a lovely photo or video of the walk. ❤️"
       },
       {
         "id": "kattenoppas",
         "category": "IN THEIR OWN FAMILIAR HOME",
         "title": "Cat sitting at home 🐱",
-        "description": "Heading out for the day or going on holiday? We offer cat sitting at home in Dokkum and nearby towns and villages. By arrangement, we visit your home so your cat can stay in their own familiar surroundings.",
+        "description": "Heading out for the day or going on holiday? We offer cat sitting at home. By arrangement, we visit your home so your cat can stay in their own familiar surroundings.",
         "features": [
           "Fresh food and clean drinking water",
           "Litter tray care",
@@ -403,8 +400,8 @@
         ],
         "alt": "Two cats snuggled together on a soft red blanket",
         "action": "Discuss cat sitting",
-        "message": "Hello! I am looking for cat sitting at home in Dokkum. Could we discuss the care and dates?",
-        "closing": "Also available outside Dokkum, on request! ❤️"
+        "message": "Hello! I am looking for cat sitting at home. Could we discuss the care and dates?",
+        "closing": "Also available in nearby towns and villages, on request! ❤️"
       }
     ],
     "helpTitle": "What suits your pet?",
@@ -423,7 +420,7 @@
     "whatsappText": "Send us a message to discuss the options for pet care or a dog walk.",
     "whatsappAction": "Open WhatsApp",
     "detailsTitle": "Contact & location",
-    "area": "Pet care and dog walking in Dokkum and the surrounding area.",
+    "area": "Homely pet care, cat sitting and lovely walks.",
     "appointment": "Drop-off and pick-up are available during these hours. Would you prefer an earlier drop-off or later pick-up? We can often arrange this with you. We always agree on times with you personally! ❤️",
     "questionsText": "Want to know more? Read our",
     "hoursTitle": "Opening hours & appointments",
