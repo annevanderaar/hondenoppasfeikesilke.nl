@@ -1,5 +1,6 @@
 {
   "nav": {
+    "brandName": "Dogs with us",
     "brandDescription": "Homely pet boarding & dog walking",
     "call": "Call us",
     "callUsAt": "Call us at",
@@ -16,7 +17,7 @@
     "language": "Language",
     "dutch": "Nederlands",
     "english": "English",
-    "brandAria": "Hondenoppas Dokkum, back to top"
+    "brandAria": "Dogs with us, back to top"
   },
   "pages": {
     "services": "Services & Care",
@@ -33,7 +34,7 @@
     "intro": "No cold kennels, but a real home in Dokkum. We care for your dog or cat with personal love and attention — just as if they were our own.",
     "request": "Get in touch",
     "askWhatsapp": "Ask us on WhatsApp",
-    "location": "Based in Dokkum · Kobbe (9101 ZL) · Personal service",
+    "location": "Based in Dokkum · Personal service",
     "heroAlt": "A small brown dog relaxing in a soft armchair",
     "photoCaption": "A familiar place,",
     "photoCaptionStrong": "where they feel at ease.",

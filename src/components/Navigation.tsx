@@ -51,8 +51,8 @@ export default function Navigation() {
         <a className="flex min-w-0 items-center gap-2 text-ink no-underline sm:gap-3" href="/" aria-label={t('nav.brandAria')}>
           <img className="size-11 shrink-0 object-contain sm:size-[54px]" src="/feike-silke-logo.png" alt="" />
           <span className="flex min-w-0 flex-col gap-0.5">
-            <strong className="whitespace-nowrap font-serif text-base font-bold leading-tight tracking-tight sm:text-[21px]">Hondenoppas Feike & Silke</strong>
-            <small className="hidden whitespace-nowrap text-[10px] text-muted sm:block sm:text-[13px]">{t('nav.brandDescription')}</small>
+            <strong className="whitespace-nowrap font-serif text-base font-bold leading-tight tracking-tight sm:text-[21px]">{t('nav.brandName')}</strong>
+            {/*<small className="hidden whitespace-nowrap text-[10px] text-muted sm:block sm:text-[13px]">{t('nav.brandDescription')}</small>*/}
           </span>
         </a>
 

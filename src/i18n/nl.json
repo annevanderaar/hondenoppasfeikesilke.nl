@@ -1,5 +1,6 @@
 {
   "nav": {
+    "brandName": "Honden bij ons",
     "brandDescription": "Huiselijke dierenopvang & uitlaatservice",
     "call": "Bel ons",
     "callUsAt": "Bel ons op",
@@ -15,7 +16,7 @@
     "language": "Taal",
     "dutch": "Nederlands",
     "english": "English",
-    "brandAria": "Hondenoppas Dokkum, naar boven",
+    "brandAria": "Honden bij ons, naar boven",
     "contact": "Contact"
   },
   "pages": {
@@ -33,7 +34,7 @@
     "intro": "Geen kille kennels, maar een echt thuis in Dokkum. We verzorgen jouw hond of kat met persoonlijke liefde en aandacht — alsof het ons eigen dier is.",
     "request": "Neem contact op",
     "askWhatsapp": "Stel een vraag via WhatsApp",
-    "location": "Actief in Dokkum · Kobbe (9101 ZL) · Persoonlijk contact",
+    "location": "Actief in Dokkum · Persoonlijk contact",
     "heroAlt": "Een kleine bruine hond zit ontspannen in een zachte fauteuil",
     "photoCaption": "Een vertrouwd plekje,",
     "photoCaptionStrong": "helemaal op z’n gemak.",
