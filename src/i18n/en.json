@@ -28,8 +28,8 @@
     "contact": "Contact"
   },
   "home": {
-    "titleStart": "A cosy sofa, cuddles and ",
-    "titleAccent": "all the attention",
+    "titleStart": "Good company, lovely moments and ",
+    "titleAccent": "lots of love",
     "intro": "A welcoming place where your pet can feel at home. With happy moments, attention, cuddles and plenty of time to relax.❤️",
     "request": "Get in touch",
     "askWhatsapp": "Ask us on WhatsApp",
@@ -91,8 +91,9 @@
       }
     ],
     "ctaKicker": "LET’S MEET",
-    "ctaTitle": "Your pet deserves a place that feels like home.",
-    "ctaText": "Tell us what you are looking for. We would be happy to help."
+    "ctaTitle": "Come and get to know us! 🐾",
+    "ctaText": "Curious about life in our home? Feel free to send us a message! We always love getting to know you and your lovely companion. ❤️",
+    "titleEnd": ". 🐾"
   },
   "faq": {
     "kicker": "GOOD TO KNOW",
@@ -417,13 +418,14 @@
     "emailText": "Tell us about your pet, the service you need and the dates you have in mind. Click the email address to send us an email.",
     "callTitle": "Call us",
     "callText": "Prefer to talk? Give us a call to discuss your questions and wishes.",
-    "whatsappText": "Send us a message to discuss the options for pet care or a dog walk.",
+    "whatsappText": "Wondering whether we can welcome your lovely companion? Or just have a question? You are always welcome to send us a WhatsApp message. 🐶",
     "whatsappAction": "Open WhatsApp",
     "detailsTitle": "Contact & location",
     "area": "Homely pet care, cat sitting and lovely walks.",
     "appointment": "Drop-off and pick-up are available during these hours. Would you prefer an earlier drop-off or later pick-up? We can often arrange this with you. We always agree on times with you personally! ❤️",
     "questionsText": "Want to know more? Read our",
     "hoursTitle": "Opening hours & appointments",
-    "hours": "Monday to Sunday · 07:00–22:00"
+    "hours": "Monday to Sunday · 07:00–22:00",
+    "whatsappTitle": "Feel free to send us a message! ❤️"
   }
 }

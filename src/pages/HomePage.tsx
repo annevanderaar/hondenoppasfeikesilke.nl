@@ -22,7 +22,7 @@ export default function HomePage() {
     <main id="home">
       <section className="mx-auto grid max-w-[1440px] items-center gap-9 px-[21px] py-11 sm:px-8 sm:py-16 lg:grid-cols-[1.2fr_1fr] lg:gap-[4vw] lg:py-[76px] xl:px-12 xl:pb-24">
         <div className="min-w-0 max-w-[680px]">
-          <h1 className="mb-4 mt-[22px] font-serif text-[clamp(46px,13vw,66px)] font-semibold leading-[1.04] tracking-[-1.6px] text-ink sm:mb-5 sm:mt-[27px] sm:text-[clamp(48px,6.3vw,82px)] sm:tracking-[-1.8px]">{t('home.titleStart')}<em className="text-clay">{t('home.titleAccent')}</em>.</h1>
+          <h1 className="mb-4 mt-[22px] font-serif text-[clamp(46px,13vw,66px)] font-semibold leading-[1.04] tracking-[-1.6px] text-ink sm:mb-5 sm:mt-[27px] sm:text-[clamp(48px,6.3vw,82px)] sm:tracking-[-1.8px]">{t('home.titleStart')}<em className="text-clay">{t('home.titleAccent')}</em>{t('home.titleEnd')}</h1>
           <p className="max-w-[510px] text-[15px] leading-[1.7] text-muted sm:text-lg sm:leading-[1.75]">{t('home.intro')}</p>
           <div className="mt-6 grid gap-2.5 sm:mt-[30px] sm:flex sm:flex-wrap sm:gap-3">
             <a className={`${buttonBase} bg-clay text-white`} href="/contact">{t('home.request')} <span className="text-xl" aria-hidden="true">↗</span></a>

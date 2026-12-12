@@ -7,7 +7,7 @@ export default function ContactPage() {
   const contactOptions = [
     { title: t('contact.emailTitle'), text: t('contact.emailText'), label: email, href: `mailto:${email}`, icon: 'mail' },
     { title: t('contact.callTitle'), text: t('contact.callText'), label: '+31 6 1431 4687', href: 'tel:+31614314687', icon: 'phone' },
-    { title: t('nav.whatsapp'), text: t('contact.whatsappText'), label: t('contact.whatsappAction'), href: 'https://wa.me/31614314687', icon: 'chat' },
+    { title: t('contact.whatsappTitle'), text: t('contact.whatsappText'), label: t('contact.whatsappAction'), href: 'https://wa.me/31614314687', icon: 'chat' },
   ]
 
   return (

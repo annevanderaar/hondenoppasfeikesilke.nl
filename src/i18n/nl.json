@@ -28,8 +28,8 @@
     "contact": "Contact"
   },
   "home": {
-    "titleStart": "Een warme bank, knuffels en ",
-    "titleAccent": "alle aandacht",
+    "titleStart": "Veel gezelligheid, fijne momentjes en ",
+    "titleAccent": "heel veel liefde",
     "intro": "Een fijn plekje waar jouw huisdier zich thuis mag voelen. Met gezellige momenten, aandacht, knuffels en natuurlijk alle tijd om lekker te ontspannen.❤️",
     "request": "Neem contact op",
     "askWhatsapp": "Stel een vraag via WhatsApp",
@@ -91,8 +91,9 @@
       }
     ],
     "ctaKicker": "EVEN KENNISMAKEN?",
-    "ctaTitle": "Jouw dier verdient een plek waar het zich thuis voelt.",
-    "ctaText": "Vertel ons gerust wat je zoekt. We denken graag met je mee."
+    "ctaTitle": "Kom gerust eens gezellig kennismaken! 🐾",
+    "ctaText": "Benieuwd hoe het er bij ons thuis aan toegaat? Stuur gerust een berichtje! We vinden het altijd leuk om jou en je lieve maatje te leren kennen. ❤️",
+    "titleEnd": ". 🐾"
   },
   "faq": {
     "kicker": "GOED OM TE WETEN",
@@ -417,13 +418,14 @@
     "emailText": "Vertel ons over jouw dier, de gewenste dienst en de periode die je in gedachten hebt. Klik op het e-mailadres om te mailen.",
     "callTitle": "Bel ons",
     "callText": "Liever persoonlijk overleggen? Bel ons om je vragen en wensen te bespreken.",
-    "whatsappText": "Stuur ons een berichtje om de mogelijkheden voor opvang of een wandeling te bespreken.",
+    "whatsappText": "Benieuwd of jouw lieve maatje bij ons terechtkan? Of wil je gewoon even iets vragen? Je mag ons altijd een WhatsAppje sturen. 🐶",
     "whatsappAction": "Open WhatsApp",
     "detailsTitle": "Contact & locatie",
     "area": "Voor huiselijke dierenopvang, kattenoppas en fijne wandelingen.",
     "appointment": "Brengen en ophalen is mogelijk binnen deze tijden. Liever eerder brengen of later ophalen? In overleg is er vaak meer mogelijk. We stemmen de tijden altijd persoonlijk met je af! ❤️",
     "questionsText": "Alvast meer weten? Bekijk de",
     "hoursTitle": "Openingstijden & afspraken",
-    "hours": "Maandag t/m zondag · 07:00–22:00 uur"
+    "hours": "Maandag t/m zondag · 07:00–22:00 uur",
+    "whatsappTitle": "Stuur ons gerust een berichtje! ❤️"
   }
 }
